@@ -1,0 +1,73 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: radial-gradient(circle at top center, rgba(59,130,246,0.10), transparent 32%), linear-gradient(180deg, #070b17 0%, #0b1020 38%, #0d1430 100%);
+    color: #e9eefb;
+    margin: 0;
+    padding: 0;
+}
+
+main {
+    min-height: 100vh;
+}
+
+.custom-navbar {
+    background: rgba(7, 11, 23, 0.55);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.18);
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+
+.custom-brand {
+    color: #ffffff !important;
+    font-weight: 800;
+    font-size: 1.9rem;
+    letter-spacing: 0.5px;
+    text-decoration: none;
+}
+
+.custom-nav-link {
+    color: #d7def8 !important;
+    font-weight: 500;
+    transition: 0.25s ease;
+}
+
+    .custom-nav-link:hover {
+        color: #ffffff !important;
+    }
+
+.custom-nav-btn {
+    background: linear-gradient(135deg, #4f7cff, #8b5cf6);
+    color: white !important;
+    border: none;
+    border-radius: 16px;
+    padding: 0.85rem 1.5rem;
+    font-weight: 700;
+    box-shadow: 0 10px 25px rgba(79, 124, 255, 0.30);
+}
+
+    .custom-nav-btn:hover {
+        color: white !important;
+        transform: translateY(-1px);
+    }
+
+.custom-toggler {
+    border-color: rgba(255,255,255,0.15);
+}
+
+    .custom-toggler .navbar-toggler-icon {
+        filter: invert(1);
+    }
+
+.footer-custom {
+    border-top: 1px solid rgba(255,255,255,0.08);
+    color: #90a0d0;
+    padding: 22px 0;
+    background: #0a0f1d;
+}
